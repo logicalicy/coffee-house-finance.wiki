@@ -1,4 +1,4 @@
-Getting started
+## Follow these steps to set up your first portfolio!
 
 Click the 'Register' button at the top right of the landing page:
 
