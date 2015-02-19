@@ -20,7 +20,7 @@
 
 [[ https://raw.githubusercontent.com/logicalicy/coffee-house-finance/master/wiki/getting-started/05%20View%20Positions%20of%20Portfolio.png | width = 150px ]]
 
-6. Add a new position to the portfolio:
+6 Add a new position to the portfolio:
 
 [[ https://raw.githubusercontent.com/logicalicy/coffee-house-finance/master/wiki/getting-started/06%20Add%20Position.png | width = 150px ]]
 
